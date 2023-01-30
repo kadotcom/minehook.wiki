@@ -10,6 +10,6 @@
 5. Click 'Copy Webhook URL'
 ![5](https://user-images.githubusercontent.com/76606192/215598525-d3622c66-9787-411b-bd76-7162b3673889.png)
 6. Go to the config.yml file and paste the URL given from the Webhook into the 'discordWebhook' setting.
-![6](https://user-images.githubusercontent.com/76606192/215598526-4351d9e0-7b99-4f55-8162-ab6e0dcdba26.png)
-7. Save the config.yml and start the server. If you see this message, it worked.
+![6](https://user-images.githubusercontent.com/76606192/215623638-0ba78dd8-7994-43e4-9006-d31a631099c0.png)
+7. Save the config.yml and start the server. If you see this message, it worked.\
 ![7](https://user-images.githubusercontent.com/76606192/215598513-4973aba8-0b67-4771-8ff8-282f0adbad12.png)
