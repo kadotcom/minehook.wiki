@@ -1,5 +1,5 @@
 # PROPER WIKI COMING SOON
-1. Install the plugin on to your server and restart it, after it restarts, shut the server down and either use a #logs channel or create a #logs channel
+1. Install the plugin on to your server and restart it, after it restarts, shut the server down and either use a #logs channel or create a #logs channel\
 ![1](https://user-images.githubusercontent.com/76606192/215598518-3e2712b6-2ef9-454f-bf4e-a80d1a44ffae.png)
 2. Click the gear icon next to the channel.
 ![2](https://user-images.githubusercontent.com/76606192/215598521-ba49fe4b-0ed3-4859-a39c-8d626338fd96.png)
