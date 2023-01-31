@@ -5,3 +5,5 @@
 <p align="center">
 Welcome to the Minehook wiki!
 </p>
+
+Minehook is a minecraft plugin that logs events using Discord's webhook feature.
